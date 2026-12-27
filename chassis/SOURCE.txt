@@ -1,0 +1,3 @@
+Base officielle des homologations suisses : Office federal des routes OFROU / ASTRA, donnees ouvertes (TG-Automobil).
+https://opendata.astra.admin.ch/ivzod/2000-Typengenehmigungen_TG_TARGA/
+Fiches classees par numero de chassis pour Alami Auto.
